@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+data/uploads/
+saved_models/
+reports/
+work/

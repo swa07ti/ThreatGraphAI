@@ -1,0 +1,11 @@
+fastapi==0.121.3
+uvicorn[standard]==0.38.0
+pandas==2.3.3
+numpy==2.3.5
+python-multipart==0.0.20
+scikit-learn==1.9.1
+networkx==3.7
+joblib==1.6.0
+torch==2.15.0
+torch-geometric==2.8.1
+shap==0.54.1
